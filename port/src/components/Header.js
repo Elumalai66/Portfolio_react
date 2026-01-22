@@ -65,7 +65,7 @@ export default function Header() {
 
                 {/* Mobile Menu Button */}
                 <button
-                    onClick={() => setToggleMenu(!toggleMenu)}
+                    onClick={() => setToggleMenu(!toggleMenu)} 
                     className="block bg-slate-800 md:hidden"
                 >
                     <Bars3Icon className="text-white h-6 w-6 hover:text-gray-300 transition duration-300" />
